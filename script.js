@@ -67,8 +67,6 @@ function updateLogo(theme) {
   }
 }
 
-console.log(ScrollReveal); // Check if ScrollReveal is loaded
-
 // Initialize ScrollReveal
 const sr = ScrollReveal({
     distance: '40px',
