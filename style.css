@@ -8,6 +8,7 @@
   --accent: #1f2f5d;
   --secondary-accent: #7898ad;
   --tertiary-accent: #d8d3ce;
+  --highlight: #f3d5f8d7;
   --text: #333333;
   --graph-lines: rgba(31, 47, 93, 0.10);
 
@@ -28,6 +29,7 @@ html[data-theme='dark'] {
   --tertiary-accent: #a2b1ca;
   --text: #e8edf5;
   --graph-lines: rgba(169, 204, 229, 0.12);
+  --highlight: #57325dd7;
 
   --shadow: 10px 30px rgba(0, 0, 0, 0.5);
   --border-soft: 1px solid rgba(169, 204, 229, 0.2);
@@ -235,7 +237,7 @@ nav a:hover {
 
 .about-list h3 {
   display: inline-block;
-  background-color: var(--tertiary-accent);
+  background-color: var(--highlight);
   color: var(--accent);
   padding: 2px 12px;
   border-radius: 6px;
