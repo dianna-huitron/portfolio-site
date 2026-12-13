@@ -1,192 +1,530 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Dianna Huitron Cardenas | Portfolio</title>
+    <title>Dianna Huitron Cardenas | Game &amp; UI/UX Design Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Dianna Huitron Cardenas, a Games and Interactive Media senior at Michigan State University focused on game design, UI/UX and visual design."
+    />
+    <meta name="theme-color" content="#f6f1ea" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Dianna Huitron Cardenas | Portfolio" />
+    <meta
+      property="og:description"
+      content="Game design, UI/UX and visual design projects by Dianna Huitron Cardenas, Michigan State University."
+    />
+    <link rel="icon" href="images/Dlogo.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Fira+Code:wght@400;500&family=Jost:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
+
+    <!-- Applies the saved theme before the page paints so there is no light flash in dark mode -->
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem("theme") === "dark") {
+            document.documentElement.setAttribute("data-theme", "dark");
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
+
   <body>
-    <header>
-      <div class = "header-top">
-        <a href = "#hero">
-          <img id = "site-logo" src="images/Dlogo.png" width="300" alt="Dianna Huitron Cardenas Logo" />
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo-link" href="#hero" aria-label="Back to the top">
+          <img id="site-logo" src="images/Dlogo.png" alt="Dianna Huitron Cardenas logo" />
         </a>
-        <button id="theme-mode-toggle" aria-label="Switch to Dark Mode"> 🌙</button>
+
+        <nav aria-label="Main navigation">
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <button id="theme-mode-toggle" type="button" aria-label="Switch to dark mode">🌙</button>
       </div>
-      <nav>
-        <ul>
-          <li><a href="#hero">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
     </header>
 
     <!-- Main Content begins here -->
-    <main>
+    <main id="main">
+      <!-- ============ HERO ============ -->
       <section id="hero" class="graph-paper">
-        <h1>Dianna Huitron Cardenas</h1>
-        <img
-          src="images/DiannaHuitronC.png"
-          width="150"
-          alt="Portrait of Dianna Huitron Cardenas"
-      />
-        <p>
-          A senior at Michigan State University, studying Games and Interactive
-          Media.
-        </p>
-      </section>
+        <div class="container hero-grid">
+          <div class="paper-wrap hero-paper">
+            <span class="tape tape--top" aria-hidden="true"></span>
+            <div class="paper">
+              <p class="eyebrow">Portfolio <span aria-hidden="true">✦</span> 2026</p>
+              <h1>Dianna Huitron Cardenas</h1>
+              <p class="hero-roles">
+                Game Design <span aria-hidden="true">•</span> Interactive Media
+                <span aria-hidden="true">•</span> UX/UI
+              </p>
+              <p class="hero-intro">
+                A senior at Michigan State University, studying Games and Interactive Media.
+              </p>
+              <div class="btn-row">
+                <a class="btn" href="#projects">View my projects <span aria-hidden="true">→</span></a>
+                <a class="btn btn--ghost" href="resume.pdf" target="_blank" rel="noopener">Resume <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
 
-      
-<section id="about">
-  <div class="about-layout">
+            <svg class="sticker-star" viewBox="0 0 100 100" aria-hidden="true">
+              <polygon points="50,8 62,38 94,38 68,58 78,90 50,71 22,90 32,58 6,38 38,38" />
+            </svg>
+          </div>
 
-    <!-- About Me Introduction -->
-    <div class="about-intro">
-      <h2>About Me</h2>
+          <figure class="polaroid hero-polaroid">
+            <span class="tape tape--polaroid" aria-hidden="true"></span>
+            <svg class="paperclip" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48" />
+            </svg>
+            <img
+              src="images/DiannaHuitronC.png"
+              alt="Portrait of Dianna Huitron Cardenas"
+            />
+            <figcaption>Hi, I'm Dianna <span aria-hidden="true">✦</span></figcaption>
+          </figure>
 
-      <p>
-        I focus on creating engaging and immersive experiences through game
-        development, design, and interactive media. Some of my work includes creating
-        various UI elements and screens for games and apps as well as websites.
-        I enjoy combining storytelling, creativity, and
-        technology to create meaningful experiences.
-      </p>
-    </div>
-
-    <!-- Skills and Languages -->
-    <div class="about-details">
-
-      <div class="about-list">
-        <h3>Skills</h3>
-        <ul>
-          <li>Game Design</li>
-          <li>UI/UX Design</li>
-          <li>Visual Design</li>
-          <li>Unity</li>
-          <li>Figma</li>
-          <li>Python</li>
-          <li>HTML & CSS</li>
-        </ul>
-      </div>
-
-      <div class="about-list">
-        <h3>Languages</h3>
-        <ul>
-          <li>English (fluent)</li>
-          <li>Spanish (fluent)</li>
-          <li>French (intermediate)</li>
-          <li>Korean (beginner)</li>
-        </ul>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-      <section id="projects">
-        <h2>Projects</h2>
-        <p>Here are some of my projects.</p>
-
-        <div class="project-grid">
-          <article class="project-card">
-        
-            <!-- Wasteless Project -->
-            <h3>Wasteless | Designathon 2025</h3>
-            <p>Designed a sustainable on campus food waste management solution for a designathon competition. </p>
-            <a>
-              <img src="images/WLlogo.png" width="150" alt="Wasteless Logo">
-            </a>
-            <h4>What is it?</h4>
-              <p> Wasteless is a web application designed to help students reduce food waste on campus by providing a platform for reporting and tracking food waste incidents.</p>
-              <p><strong>Description:</strong>Users are able to sign up and create an account to track their food waste and waste reduction efforts.</p>
-            <h4>The Design</h4>
-              <p>My team and I wanted to incorporate the theme of sustainability into the design, ensuring that the app not only functions well but also promotes environmental responsibility. We wanted to include the focus on food on the logo, and since it would mainly be used for on campus dining hall food waste, we used untensils in the design.</p>
-              <p>Along with that, I created two mockup web pages to visualize the user interface and experience. I wanted to incorporate many of the MSU colors and branding elements into the design since it would be used for an on-campus initiative.</p>
-              <a>
-                <img src="images/LogoProgress.png" width="300" alt="Logo Progress">
-                <img src="images/Mock_1.png" width="300" alt="Screen 1">
-                <img src="images/Mock_2.png" width="300" alt="Screen 2">
-              </a>
-          </article>
-
-          <article class="project-card">
-            <!-- ICE ON Project -->
-            <h3>ICE ON | Mobile Game App Design</h3>
-            <p>Focused on designing engaging user interfaces for a figure skating mobile game app.</p>
-            <a>
-              <img src="images/LogoPic.png" width="150" alt="ICE ON Logo">
-              <img src="images/IO_TitleScreen.png" width="300" alt="ICE ON Title Screen">
-            </a>
-            <p>
-                <a href="https://www.figma.com/proto/3xAPQEdDk2FCnj6ZtRbH6s/ICE-ON?node-id=17-94&t=gZDtjB42F9yRkzjy-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=17%3A94&show-proto-sidebar=1" target="_blank">View ICE ON!</a>
-            </p>
-            <h4>What is it?</h4>
-              <p> ICE ON is a mobile game app designed for figure skating enthusiasts by being able to perform and get scored. </p>
-              <p><strong>Description:</strong> Players can choose from a variety of skating moves and perform them to earn points.</p>
-            <h4>The Design</h4>
-              <p>The design shows how users would interact with the app. They would be performing with a combination of skills of their choosing and then scored for points. The design also includes a scoring system to track performance, as well as a ranking screen. </p>
-              <p>The aurora lights were the main inspiration for the app's visual design, creating a dynamic and engaging user experience. I wanted to keep the colors of the lights consistent to also portray the icy theme. I created all of the UI elements like icons and buttons using Figma and drew the logo using Procreate.</p>
-              <a>
-                <img src="images/Screen_1.png" width="300" alt="Gameplay Screen">
-                <img src="images/Screen_2.png" width="300" alt="Rewards Screen">
-                <img src="images/Screen_3.png" width="300" alt="Ranking Screen">
-              </a>
-          </article>
-
-          <article class="project-card">
-              <!-- Smoothie Builder Project -->
-            <h3>Smoothie Builder | Web App Design</h3>
-            <p>Created a responsive web application prototype for customizing and ordering smoothies.</p>
-            <a>
-              <img src="images/SB_openingscreen.png" width="100" alt="Title Screen">
-              <img src="images/PickCups.png" width="200" alt="Pick Cups">
-              <img src="images/PickFruit.png" width="200" alt="Pick Fruit">
-            </a>
-            <p>
-                <a href="https://www.figma.com/proto/3KYMg4qLmOgucIXrmLEk6I/Smoothie-Builder?node-id=89-435" target="_blank">View Smoothie Builder</a>
-            </p>
-            <h4>What is it?</h4>
-              <p>This web application prototype is designed to make building smoothies for an order be more fun and efficient.</p>
-              <p><strong>Description:</strong> Users can pick between different cups and fruits to build their perfect smoothie.</p>
-            <h4>The Design</h4>
-              <p>The design uses green accents inspired by Mexican art to convey a sense of sustainability and freshness. It is also inspired by selection games like dress up games in which you can swipe and choose the items you like.</p>
-              <p>The title screen includes a play button with a design inspired by papel picado, which is a traditional Mexican paper cutting art. I chose to add this element to add my own personal touch as well as it reminding me of nice cold fruits on a hot Mexico summer day! The droplets around the logo are also inspired by Mexican art, in this case drop shapes that are usually found in Mexican ceramic mugs</p>
-              <a> 
-                <img src="images/Designs.png" width="200" alt="Title Screen Elements">
-                <img src="images/pexels-gilgarza-745199.jpg" width="200" alt="Inspirational Images">
-              </a>
-          </article>
+          <span class="sparkle sparkle--1" aria-hidden="true">✦</span>
+          <span class="sparkle sparkle--2" aria-hidden="true">✦</span>
+          <span class="sparkle sparkle--3" aria-hidden="true">✧</span>
         </div>
-        
       </section>
-      <section id="contact">
-        <h2>Contact</h2>
-        <p>Feel free to reach out to me!</p>
 
-        <ul>
-          <li>
-            Email:
-            <a href="mailto:diannahuitronc@gmail.com">diannahuitronc@gmail.com</a>
-          </li>
-          <li>
-            LinkedIn:
-            <a href="https://www.linkedin.com/in/dianna-huitron-a78786357" target="_blank">linkedin.com/in/dianna-huitron-a78786357</a>
-          </li>
-          <li>
-            GitHub: 
-            <a href="https://github.com/dianna-huitron" target="_blank">github.com/dianna-huitron</a>
-          </li>
-        </ul>
+      <!-- ============ ABOUT ============ -->
+      <section id="about">
+        <div class="container">
+          <div class="about-card">
+            <div class="about-layout">
+              <!-- About Me Introduction -->
+              <div class="about-intro">
+                <div class="section-head">
+                  <h2>About Me</h2>
+                </div>
+
+                <p>
+                  I focus on creating engaging and immersive experiences through game
+                  development, design, and interactive media. Some of my work includes
+                  creating UI elements and screens for games, apps and websites. I enjoy
+                  combining storytelling, creativity, and technology to create meaningful
+                  experiences.
+                </p>
+
+                <!-- Little ID badge -->
+                <div class="id-card" aria-label="Quick facts">
+                  <p class="id-title">Portfolio <span aria-hidden="true">✦</span> ID</p>
+                  <dl>
+                    <dt>Name</dt>
+                    <dd>Dianna Huitron Cardenas</dd>
+                    <dt>Focus</dt>
+                    <dd>Game Design · UI/UX</dd>
+                    <dt>School</dt>
+                    <dd>Michigan State University</dd>
+                    <dt>Status</dt>
+                    <dd>Senior</dd>
+                  </dl>
+                  <div class="barcode" aria-hidden="true"></div>
+                </div>
+              </div>
+
+              <!-- Skills and Languages -->
+              <div class="about-details">
+                <div class="about-list">
+                  <h3>Skills</h3>
+                  <ul>
+                    <li>Game Design</li>
+                    <li>UI/UX Design</li>
+                    <li>Visual Design</li>
+                    <li>Unity</li>
+                    <li>Figma</li>
+                    <li>Python</li>
+                    <li>HTML &amp; CSS</li>
+                  </ul>
+                </div>
+
+                <div class="about-list">
+                  <h3>Languages</h3>
+                  <ul>
+                    <li>English (fluent)</li>
+                    <li>Spanish (fluent)</li>
+                    <li>French (intermediate)</li>
+                    <li>Korean (beginner)</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PROJECTS ============ -->
+      <section id="projects">
+        <div class="container">
+          <div class="section-head">
+            <h2>Projects</h2>
+          </div>
+          <p class="section-intro">Here are some of my projects. Click any image to view it larger.</p>
+
+          <div class="project-grid">
+            <!-- Wasteless Project -->
+            <article class="project-card">
+              <span class="tape tape--tl" aria-hidden="true"></span>
+
+              <header class="project-head">
+                <span class="project-num" aria-hidden="true">01</span>
+                <div>
+                  <h3>Wasteless</h3>
+                  <p class="project-sub">Designathon 2025</p>
+                </div>
+              </header>
+
+              <ul class="tags">
+                <li>Web App</li>
+                <li>Branding</li>
+                <li>UI Design</li>
+                <li>Team Project</li>
+              </ul>
+
+              <p class="project-lede">
+                Designed a sustainable on-campus food waste management solution for a
+                designathon competition.
+              </p>
+
+              <div class="gallery gallery--logo">
+                <figure class="shot">
+                  <img class="zoomable" src="images/WLlogo.png" alt="Wasteless logo" />
+                  <figcaption>Wasteless logo</figcaption>
+                </figure>
+              </div>
+
+              <div class="project-body">
+                <div>
+                  <h4>What is it?</h4>
+                  <p>
+                    Wasteless is a web application designed to help students reduce food waste
+                    on campus by providing a platform for reporting and tracking food waste
+                    incidents.
+                  </p>
+                  <p>
+                    <strong>Description:</strong> Users are able to sign up and create an
+                    account to track their food waste and waste reduction efforts.
+                  </p>
+                </div>
+                <div>
+                  <h4>The Design</h4>
+                  <p>
+                    My team and I wanted to incorporate the theme of sustainability into the
+                    design, ensuring that the app not only functions well but also promotes
+                    environmental responsibility. We wanted to include a focus on food in the
+                    logo, and since it would mainly be used for on-campus dining hall food
+                    waste, we used utensils in the design.
+                  </p>
+                  <p>
+                    Along with that, I created two mockup web pages to visualize the user
+                    interface and experience. I wanted to incorporate many of the MSU colors
+                    and branding elements into the design since it would be used for an
+                    on-campus initiative.
+                  </p>
+                </div>
+              </div>
+
+              <h4 class="process-title">Process &amp; Screens</h4>
+              <div class="gallery">
+                <figure class="shot">
+                  <img class="zoomable" src="images/LogoProgress.png" alt="Wasteless logo progress sketches" />
+                  <figcaption>Logo progress</figcaption>
+                </figure>
+                <figure class="shot">
+                  <img class="zoomable" src="images/Mock_1.png" alt="Wasteless mockup, web page 1" />
+                  <figcaption>Mockup 1</figcaption>
+                </figure>
+                <figure class="shot">
+                  <img class="zoomable" src="images/Mock_2.png" alt="Wasteless mockup, web page 2" />
+                  <figcaption>Mockup 2</figcaption>
+                </figure>
+              </div>
+            </article>
+
+            <!-- ICE ON Project -->
+            <article class="project-card">
+              <span class="tape tape--tr" aria-hidden="true"></span>
+
+              <header class="project-head">
+                <span class="project-num" aria-hidden="true">02</span>
+                <div>
+                  <h3>ICE ON</h3>
+                  <p class="project-sub">Mobile Game App Design</p>
+                </div>
+              </header>
+
+              <ul class="tags">
+                <li>Mobile Game</li>
+                <li>UI Design</li>
+                <li>Logo Illustration</li>
+                <li>Figma</li>
+                <li>Procreate</li>
+              </ul>
+
+              <p class="project-lede">
+                Focused on designing engaging user interfaces for a figure skating mobile game
+                app.
+              </p>
+
+              <div class="gallery gallery--logo">
+                <figure class="shot">
+                  <img class="zoomable" src="images/LogoPic.png" alt="ICE ON logo" />
+                  <figcaption>Logo</figcaption>
+                </figure>
+                <figure class="shot">
+                  <img class="zoomable" src="images/IO_TitleScreen.png" alt="ICE ON title screen" />
+                  <figcaption>Title screen</figcaption>
+                </figure>
+              </div>
+
+              <p class="btn-row">
+                <a
+                  class="btn"
+                  href="https://www.figma.com/proto/3xAPQEdDk2FCnj6ZtRbH6s/ICE-ON?node-id=17-94&amp;t=gZDtjB42F9yRkzjy-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=17%3A94&amp;show-proto-sidebar=1"
+                  target="_blank"
+                  rel="noopener"
+                  >View ICE ON! <span aria-hidden="true">↗</span></a
+                >
+              </p>
+
+              <div class="project-body">
+                <div>
+                  <h4>What is it?</h4>
+                  <p>
+                    ICE ON is a mobile game app for figure skating enthusiasts, where players
+                    can perform and get scored.
+                  </p>
+                  <p>
+                    <strong>Description:</strong> Players can choose from a variety of skating
+                    moves and perform them to earn points.
+                  </p>
+                </div>
+                <div>
+                  <h4>The Design</h4>
+                  <p>
+                    The design shows how users would interact with the app. They would be
+                    performing with a combination of skills of their choosing and then scored
+                    for points. The design also includes a scoring system to track
+                    performance, as well as a ranking screen.
+                  </p>
+                  <p>
+                    The aurora lights were the main inspiration for the app's visual design,
+                    creating a dynamic and engaging user experience. I wanted to keep the
+                    colors of the lights consistent to also portray the icy theme. I created
+                    all of the UI elements like icons and buttons using Figma and drew the
+                    logo using Procreate.
+                  </p>
+                </div>
+              </div>
+
+              <h4 class="process-title">Process &amp; Screens</h4>
+              <div class="gallery">
+                <figure class="shot">
+                  <img class="zoomable" src="images/Screen_1.png" alt="ICE ON gameplay screen" />
+                  <figcaption>Gameplay screen</figcaption>
+                </figure>
+                <figure class="shot">
+                  <img class="zoomable" src="images/Screen_2.png" alt="ICE ON rewards screen" />
+                  <figcaption>Rewards screen</figcaption>
+                </figure>
+                <figure class="shot">
+                  <img class="zoomable" src="images/Screen_3.png" alt="ICE ON ranking screen" />
+                  <figcaption>Ranking screen</figcaption>
+                </figure>
+              </div>
+            </article>
+
+            <!-- Smoothie Builder Project -->
+            <article class="project-card">
+              <span class="tape tape--tl" aria-hidden="true"></span>
+
+              <header class="project-head">
+                <span class="project-num" aria-hidden="true">03</span>
+                <div>
+                  <h3>Smoothie Builder</h3>
+                  <p class="project-sub">Web App Design</p>
+                </div>
+              </header>
+
+              <ul class="tags">
+                <li>Web App</li>
+                <li>UI/UX Design</li>
+                <li>Responsive</li>
+                <li>Figma Prototype</li>
+              </ul>
+
+              <p class="project-lede">
+                Created a responsive web application prototype for customizing and ordering
+                smoothies.
+              </p>
+
+              <div class="gallery">
+                <figure class="shot">
+                  <img class="zoomable" src="images/SB_openingscreen.png" alt="Smoothie Builder title screen" />
+                  <figcaption>Title screen</figcaption>
+                </figure>
+                <figure class="shot">
+                  <img class="zoomable" src="images/PickCups.png" alt="Smoothie Builder cup selection screen" />
+                  <figcaption>Pick cups</figcaption>
+                </figure>
+                <figure class="shot">
+                  <img class="zoomable" src="images/PickFruit.png" alt="Smoothie Builder fruit selection screen" />
+                  <figcaption>Pick fruit</figcaption>
+                </figure>
+              </div>
+
+              <p class="btn-row">
+                <a
+                  class="btn"
+                  href="https://www.figma.com/proto/3KYMg4qLmOgucIXrmLEk6I/Smoothie-Builder?node-id=89-435"
+                  target="_blank"
+                  rel="noopener"
+                  >View Smoothie Builder <span aria-hidden="true">↗</span></a
+                >
+              </p>
+
+              <div class="project-body">
+                <div>
+                  <h4>What is it?</h4>
+                  <p>
+                    This web application prototype is designed to make building smoothies for
+                    an order more fun and efficient.
+                  </p>
+                  <p>
+                    <strong>Description:</strong> Users can pick between different cups and
+                    fruits to build their perfect smoothie.
+                  </p>
+                </div>
+                <div>
+                  <h4>The Design</h4>
+                  <p>
+                    The design uses green accents inspired by Mexican art to convey a sense of
+                    sustainability and freshness. It is also inspired by selection games like
+                    dress up games, in which you can swipe and choose the items you like.
+                  </p>
+                  <p>
+                    The title screen includes a play button with a design inspired by papel
+                    picado, a traditional Mexican paper cutting art. I chose to add this
+                    element as my own personal touch, and because it reminds me of nice cold
+                    fruits on a hot Mexico summer day! The droplets around the logo are also
+                    inspired by Mexican art, in this case drop shapes that are usually found
+                    on Mexican ceramic mugs.
+                  </p>
+                </div>
+              </div>
+
+              <h4 class="process-title">Inspiration</h4>
+              <div class="gallery">
+                <figure class="shot">
+                  <img class="zoomable" src="images/Designs.png" alt="Smoothie Builder title screen design elements" />
+                  <figcaption>Title screen elements</figcaption>
+                </figure>
+                <figure class="shot">
+                  <img class="zoomable" src="images/pexels-gilgarza-745199.jpg" alt="Inspirational reference photo" loading="lazy" />
+                  <figcaption>Inspiration</figcaption>
+                </figure>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section id="contact">
+        <div class="container">
+          <div class="paper-wrap contact-paper">
+            <span class="tape tape--top" aria-hidden="true"></span>
+            <div class="paper paper--lavender">
+              <div class="contact-layout">
+                <div class="contact-intro">
+                  <div class="section-head">
+                    <h2>Get In Touch</h2>
+                  </div>
+                  <p>
+                    Feel free to reach out to me for collaborations, opportunities, or just to
+                    say hi!
+                  </p>
+                  <p class="btn-row">
+                    <a class="btn" href="mailto:diannahuitronc@gmail.com">Email me <span aria-hidden="true">→</span></a>
+                  </p>
+                </div>
+
+                <ul class="contact-list">
+                  <li>
+                    <span class="icon-circle" aria-hidden="true">
+                      <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" /><polyline points="22,6 12,13 2,6" /></svg>
+                    </span>
+                    <span class="contact-text">
+                      <span class="contact-label">Email</span>
+                      <a href="mailto:diannahuitronc@gmail.com">diannahuitronc@gmail.com</a>
+                    </span>
+                  </li>
+                  <li>
+                    <span class="icon-circle" aria-hidden="true">
+                      <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect x="2" y="9" width="4" height="12" /><circle cx="4" cy="4" r="2" /></svg>
+                    </span>
+                    <span class="contact-text">
+                      <span class="contact-label">LinkedIn</span>
+                      <a href="https://www.linkedin.com/in/dianna-huitron-a78786357" target="_blank" rel="noopener">linkedin.com/in/dianna-huitron-a78786357</a>
+                    </span>
+                  </li>
+                  <li>
+                    <span class="icon-circle" aria-hidden="true">
+                      <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" /></svg>
+                    </span>
+                    <span class="contact-text">
+                      <span class="contact-label">GitHub</span>
+                      <a href="https://github.com/dianna-huitron" target="_blank" rel="noopener">github.com/dianna-huitron</a>
+                    </span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
     </main>
-    <footer>
-      <p>&copy; 2026 Dianna Huitron Cardenas. All rights reserved.</p>
+
+    <footer class="site-footer">
+      <p>
+        <span aria-hidden="true">✦</span>
+        Dianna Huitron Cardenas
+        <span class="dot" aria-hidden="true">•</span>
+        Michigan State University
+        <span class="dot" aria-hidden="true">•</span>
+        &copy; 2026
+        <span aria-hidden="true">✦</span>
+      </p>
     </footer>
+
+    <a href="#hero" class="to-top" aria-label="Back to top">↑</a>
+
+    <!-- Click-to-enlarge viewer for project images -->
+    <dialog id="lightbox" class="lightbox" aria-label="Enlarged project image">
+      <button type="button" class="lightbox-close" aria-label="Close image">✕</button>
+      <img src="" alt="" />
+      <p class="lightbox-caption"></p>
+    </dialog>
+
     <script src="https://unpkg.com/scrollreveal"></script>
     <script src="script.js"></script>
   </body>
 </html>
-         
